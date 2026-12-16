@@ -347,7 +347,7 @@
         class="footer-logo"
       />
       <div class="footer-text">
-        <span>© 2026 MAICXEN EDGE</span>
+        <span>© <span class="js-year">2026</span> MAICXEN EDGE</span>
         <span class="sep">·</span>
         <span>iot.maicxen.it</span>
         <span class="sep">·</span>
@@ -356,6 +356,7 @@
     </div>
   </footer>
 
+  <script>document.querySelectorAll('.js-year').forEach(function(e){e.textContent=new Date().getFullYear();});</script>
   <script type="module" src="./flasher/js/main.js?v=2.6.0"></script>
   <script type="module" src="./flasher/js/profile-widget.js?v=2.5.1"></script>
 </body>
